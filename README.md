@@ -2,6 +2,18 @@
 
 This repository contains Homebrew formulas and casks for various tools and applications developed by Egor Kotov.
 
+## Das Commander
+
+Dual-pane file manager for macOS (Apple Silicon, macOS 13+): a fork of Nimble Commander-Fork with features ported from Dextra Commander.
+
+```bash
+brew install --cask e-kotov/tap/das-commander
+```
+
+The cask installs the Apple Development-signed release, verifies the pinned code signature, and clears the quarantine attribute. The app updates itself (`Check for Updates…`); `brew upgrade --greedy` also upgrades it. More info at the [main repository](https://github.com/e-kotov/das-commander).
+
+---
+
 ## JumpCut
 
 Instant macOS Spaces switching: replaces the slow desktop-slide animation of a four-finger horizontal trackpad swipe with a near-instant native transition. Experimental; primary target is macOS 27 on Apple Silicon, with a live 0–120 ms pacing slider and instant Native fallback.
