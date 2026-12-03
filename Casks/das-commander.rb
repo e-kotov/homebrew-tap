@@ -1,6 +1,6 @@
 cask "das-commander" do
-  version "2.1.0"
-  sha256 "5d392a8e324ccca6f406e69ca76a6270015e6dfe79fe37d0b7f838c4b957f88a"
+  version "2.2.0"
+  sha256 "f28a9725007c82264c80472daa6115f8bdcd935fa398483b2e11e79e0a7e621e"
 
   url "https://github.com/e-kotov/das-commander/releases/download/v#{version}/DasCommander-#{version}.dmg"
   name "Das Commander"
