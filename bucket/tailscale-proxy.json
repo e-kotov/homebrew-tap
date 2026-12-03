@@ -1,19 +1,19 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/e-kotov/tailscale-proxy-app/releases/download/v0.1.2/tailscale-proxy_0.1.2_windows_x86_64.zip",
+            "url": "https://github.com/e-kotov/tailscale-proxy-app/releases/download/v0.1.3/tailscale-proxy_0.1.3_windows_x86_64.zip",
             "bin": [
                 "tailscale-proxy.exe"
             ],
-            "hash": "9379faa22df8fc647951d7a2df4314b3e912ab057b8afddb50f96be2ac65b8da"
+            "hash": "52df6970460cd9398b7e6264161e7dd868d70eb58a4097349ef4ded75edc91aa"
         },
         "arm64": {
-            "url": "https://github.com/e-kotov/tailscale-proxy-app/releases/download/v0.1.2/tailscale-proxy_0.1.2_windows_arm64.zip",
+            "url": "https://github.com/e-kotov/tailscale-proxy-app/releases/download/v0.1.3/tailscale-proxy_0.1.3_windows_arm64.zip",
             "bin": [
                 "tailscale-proxy.exe"
             ],
-            "hash": "77c70e0bb957d7b0cb0552e0471ae67459adbd547b7cea9d1f676d8e52c61f6b"
+            "hash": "43818882041837a48fdb97275608e947cfa1753aa297cb4a4a07c90d43648022"
         }
     },
     "homepage": "https://github.com/e-kotov/tailscale-proxy-app",
