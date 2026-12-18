@@ -1,6 +1,6 @@
 cask "t3-code-ek" do
-  version "0.1.17-ek.202612180001"
-  sha256 "b91b955f75c2f73f0339acddf9314a80a910e8240974ce3fd04ed58a9e1126f9"
+  version "0.1.17-ek.202612180002"
+  sha256 "4613d323ce4af80bfa81ba1da47cda036254cb70bf5f0967c548fe364bdacd19"
 
   url "https://github.com/e-kotov/t3code/releases/download/v#{version}/T3-Code-#{version}-arm64.dmg"
   name "T3 Code EK"
